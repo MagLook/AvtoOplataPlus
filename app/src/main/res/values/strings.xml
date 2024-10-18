@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AutoOplata</string>
+    <string name="support_desc">Вы можете задать любой вопрос нашему боту в Телеграм и он с радостью вам поможет. Просто перейдите по ссылке
+t.me/ofptkbot
+Или напишите свой вопрос прямо в приложении, используя поле ниже. Обращаем ваше внимание на то, что на обработку запроса может потребоваться некоторое время.</string>
+    <string name="tab">\u0009</string>
+    <string name="auth_text">Я соглашаюсь на обработку моих персональных данных в соответствии с <a href="https://google.com">Политикой конфиденциальности</a> и принимаю условия <a href="https://google.com">Пользовательского соглашения</a></string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

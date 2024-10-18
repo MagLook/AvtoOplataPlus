@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1011831828914",
+    "project_id": "autooplata",
+    "storage_bucket": "autooplata.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011831828914:android:97b40941cc0651e3f274ab",
+        "android_client_info": {
+          "package_name": "com.allfuel.autooplata"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011831828914-kuf68j7lmeqj695b7mi0k7nd4sg6fa4t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDabGecw86uAgA4SAlTyHAd94pggIQQm9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011831828914-kuf68j7lmeqj695b7mi0k7nd4sg6fa4t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splash_fragment">
+
+    <fragment
+        android:id="@+id/splash_fragment"
+        android:name="com.allfuel.autooplata.fragments.SplashFragment"
+        android:label=""
+        tools:layout="@layout/fragment_splash" />
+
+    <fragment
+        android:id="@+id/auth_fragment"
+        android:name="com.allfuel.autooplata.fragments.auth.AuthFragment"
+        android:label=""
+        tools:layout="@layout/fragment_auth" />
+
+    <fragment
+        android:id="@+id/unknown_user_fragment"
+        android:name="com.allfuel.autooplata.fragments.auth.UnknownUserFragment"
+        android:label=""
+        tools:layout="@layout/fragment_unknown_user" />
+
+    <fragment
+        android:id="@+id/password_fragment"
+        android:name="com.allfuel.autooplata.fragments.auth.PasswordFragment"
+        android:label=""
+        tools:layout="@layout/fragment_password" />
+
+    <fragment
+        android:id="@+id/code_input_fragment"
+        android:name="com.allfuel.autooplata.fragments.auth.CodeInputFragment"
+        android:label=""
+        tools:layout="@layout/fragment_code_input" />
+
+    <action
+        android:id="@+id/start_password_fragment_clear"
+        app:destination="@id/password_fragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+
+    <action
+        android:id="@+id/start_profile_fragment_clear"
+        app:destination="@id/profile_fragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+
+    <action
+        android:id="@+id/start_map_fragment_clear"
+        app:destination="@id/map_fragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+
+    <action
+        android:id="@+id/start_scan_fragment_clear"
+        app:destination="@id/scan_fragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+
+
+    <action
+        android:id="@+id/start_cards_fragment_clear"
+        app:destination="@id/cards_fragment"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
+
+    <fragment
+        android:id="@+id/biometric_first_fragment"
+        android:name="com.allfuel.autooplata.fragments.auth.BiometricFirstFragment"
+        android:label=""
+        tools:layout="@layout/fragment_biometric_first" />
+
+    <dialog
+        android:id="@+id/block_card_fragment"
+        android:name="com.allfuel.autooplata.fragments.dialog.BlockCardFragment"
+        android:label=""
+        tools:layout="@layout/fragment_block_card" />
+
+    <fragment
+        android:id="@+id/log_out_fragment"
+        android:name="com.allfuel.autooplata.fragments.LogOutFragment"
+        android:label=""
+        tools:layout="@layout/fragment_log_out" />
+
+    <fragment
+        android:id="@+id/settings_fragment"
+        android:name="com.allfuel.autooplata.fragments.SettingsFragment"
+        android:label=""
+        tools:layout="@layout/fragment_settings" />
+
+    <action
+        android:id="@+id/start_card_lock_fragment"
+        app:destination="@id/card_lock_fragment" />
+
+    <fragment
+        android:id="@+id/card_lock_fragment"
+        android:name="com.allfuel.autooplata.fragments.CardLockFragment"
+        android:label=""
+        tools:layout="@layout/fragment_card_lock">
+        <argument
+            android:name="locked"
+            android:defaultValue="true"
+            app:argType="boolean" />
+
+    </fragment>
+
+    <dialog
+        android:id="@+id/block_card_confirm_fragment"
+        android:name="com.allfuel.autooplata.fragments.dialog.BlockCardConfirmFragment"
+        android:label=""
+        tools:layout="@layout/fragment_block_card_confirm" />
+
+    <fragment
+        android:id="@+id/profile_fragment"
+        android:name="com.allfuel.autooplata.fragments.ProfileFragment"
+        android:label=""
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/about_fragment"
+        android:name="com.allfuel.autooplata.fragments.AboutFragment"
+        android:label=""
+        tools:layout="@layout/fragment_about" />
+
+
+    <fragment
+        android:id="@+id/map_fragment"
+        android:name="com.allfuel.autooplata.fragments.MapFragment"
+        android:label=""
+        tools:layout="@layout/fragment_map" />
+
+    <dialog
+        android:id="@+id/station_select_fragment"
+        android:name="com.allfuel.autooplata.fragments.dialog.StationSelectFragment"
+        android:label=""
+        tools:layout="@layout/fragment_select_station" />
+
+    <fragment
+        android:id="@+id/filter_fragment"
+        android:name="com.allfuel.autooplata.fragments.FilterFragment"
+        android:label=""
+        tools:layout="@layout/fragment_filter" />
+
+    <fragment
+        android:id="@+id/station_search_fragment"
+        android:name="com.allfuel.autooplata.fragments.StationSearchFragment"
+        android:label=""
+        tools:layout="@layout/fragment_station_search" />
+
+    <fragment
+        android:id="@+id/support_message_sent_fragment"
+        android:name="com.allfuel.autooplata.fragments.SupportMessageSentFragment"
+        android:label=""
+        tools:layout="@layout/fragment_support_message_sent" />
+
+    <dialog
+        android:id="@+id/station_info_fragment"
+        android:name="com.allfuel.autooplata.fragments.dialog.StationInfoFragment"
+        android:label="StationInfoFragment"
+        tools:layout="@layout/fragment_station_info" />
+
+    <fragment
+        android:id="@+id/scan_fragment"
+        android:name="com.allfuel.autooplata.fragments.ScanFragment"
+        android:label=""
+        tools:layout="@layout/fragment_scan" />
+
+    <fragment
+        android:id="@+id/cards_fragment"
+        android:name="com.allfuel.autooplata.fragments.CardsFragment"
+        android:label=""
+        tools:layout="@layout/fragment_cards" />
+
+    <fragment
+        android:id="@+id/card_detail_fragment"
+        android:name="com.allfuel.autooplata.fragments.CardDetailFragment"
+        android:label=""
+        tools:layout="@layout/fragment_card_detail" />
+
+    <fragment
+        android:id="@+id/receipts_fragment"
+        android:name="com.allfuel.autooplata.fragments.ReceiptsFragment"
+        android:label=""
+        tools:layout="@layout/fragment_receipts" />
+
+    <fragment
+        android:id="@+id/receipt_detail_fragment"
+        android:name="com.allfuel.autooplata.fragments.ReceiptDetailFragment"
+        android:label=""
+        tools:layout="@layout/fragment_receipt_detail" />
+
+    <fragment
+        android:id="@+id/order_creation_fragment"
+        android:name="com.allfuel.autooplata.fragments.payment.OrderCreationFragment"
+        android:label=""
+        tools:layout="@layout/fragment_order_creation" />
+
+    <fragment
+        android:id="@+id/select_card_fragment"
+        android:name="com.allfuel.autooplata.fragments.SelectCardFragment"
+        android:label=""
+        tools:layout="@layout/fragment_select_card" />
+
+    <fragment
+        android:id="@+id/auto_payment_fragment"
+        android:name="com.allfuel.autooplata.fragments.payment.AutoPaymentFragment"
+        android:label=""
+        tools:layout="@layout/fragment_auto_payment" />
+
+    <fragment
+        android:id="@+id/web_payment_fragment"
+        android:name="com.allfuel.autooplata.fragments.payment.WebPaymentFragment"
+        android:label=""
+        tools:layout="@layout/fragment_web_payment" />
+
+</navigation>

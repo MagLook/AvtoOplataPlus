@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ic_navigator"
+        android:title="Карта"
+        android:icon="@drawable/ic_map"/>
+    <item
+        android:id="@+id/ic_profile"
+        android:title="Профиль"
+        android:icon="@drawable/ic_person"/>
+</menu>
